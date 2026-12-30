@@ -1,0 +1,85 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer"><link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20aria-hidden%3D%22true%22%20viewBox%3D%220%200%2036%2036%22%20fill%3D%22none%22%3E%3Crect%20width%3D%2236%22%20height%3D%2236%22%20rx%3D%2210%22%20fill%3D%22%23096658%22%2F%3E%3Cpath%20d%3D%22M7%2012.5%2018%207l11%205.5v11L18%2029%207%2023.5z%22%20fill%3D%22%23ddf4e7%22%2F%3E%3Cpath%20d%3D%22m7%2012.5%2011%205.6%2011-5.6M18%2018.1V29m5.5-13.7-11-5.6%22%20stroke%3D%22%23096658%22%20stroke-width%3D%221.6%22%2F%3E%3C%2Fsvg%3E"><title>仓配工具箱</title><style>*{box-sizing:border-box}
+:root{--ink:#152e31;--teal:#096658;--dim:#536968;--line:#dce6e2;--light:#f5f8f6}
+body{margin:0;background:var(--light);color:var(--ink);font:15px/1.65 "Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+svg{display:block;width:22px;height:22px;flex-shrink:0}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #dd9225;outline-offset:4px}
+.wrap{width:min(1100px,90%);margin:auto}
+header{border-bottom:1px solid var(--line);background:white}
+header .wrap,.brand,.privacy,.back,.open,.top,.cardbottom,.locktop,footer{display:flex;align-items:center}
+header .wrap{height:75px;justify-content:space-between}
+.brand{gap:11px;font-size:18px;font-weight:700;letter-spacing:.02em}
+.brand svg{width:36px;height:36px}
+.privacy,.back{gap:7px;font-size:14px;color:var(--dim)}
+.privacy svg,.back svg,footer svg{width:17px;height:17px}
+.back:hover{color:var(--teal);text-decoration:underline}
+.hero{position:relative;display:flex;justify-content:space-between;align-items:center;padding:54px 0 38px;gap:20px}
+h1,h2,p{margin:0}
+h1{font-size:clamp(32px,4.6vw,48px);line-height:1.3;letter-spacing:-.03em}
+.hero p{color:var(--dim);margin-top:12px;font-size:16px;line-height:1.9}
+.hero .scene{width:32%;height:auto;max-width:315px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.card,.panel{background:white;border:1px solid var(--line);box-shadow:0 3px 7px #0b403404;border-radius:20px}
+.card{padding:27px;display:flex;flex-direction:column;transition:box-shadow .18s,border-color .18s}
+.card:hover{box-shadow:0 9px 26px #163c3410;border-color:#84b4a8}
+.top,.cardbottom{justify-content:space-between;gap:10px}
+.icon{display:grid;place-items:center;width:52px;height:52px;border-radius:15px;background:#def4eb;color:#086354}
+.icon svg{width:28px;height:28px}
+.audit{background:#e9efff;color:#3e5caf}
+.labels{background:#fef0d9;color:#a15c0c}
+.ver{color:#607672;font:500 13px/1.4 Consolas,monospace;letter-spacing:.035em;white-space:nowrap}
+h2{font-size:clamp(18px,1.6vw,21px);margin:24px 0 9px;line-height:1.45}
+.card p{color:var(--dim);margin-bottom:29px;line-height:1.85}
+.cardbottom{margin-top:auto;border-top:1px solid #e9eeec;padding-top:20px;font-weight:600;color:var(--teal)}
+.open{gap:7px}
+.open svg{width:16px;height:16px}
+.cardbottom>svg{width:20px;height:20px}
+footer{margin:30px 0 40px;gap:8px;color:var(--dim);font-size:13px}
+.gate{max-width:462px;width:90%;margin:clamp(40px,10vh,105px) auto}
+.panel{padding:36px 34px}
+.locktop{justify-content:space-between;margin-bottom:22px}
+.panel h1{font-size:clamp(21px,4vw,25px);line-height:1.5}
+.panel p{font-size:14px;color:var(--dim);margin-top:9px}
+form{margin-top:28px}
+label{display:block;margin:0 0 7px;font-weight:600;font-size:14px}
+.field{position:relative}
+input,button{font:inherit}
+button{cursor:pointer}
+input{display:block;color:var(--ink);background:#fbfcfc;width:100%;padding:0 58px 0 14px;height:50px;border:1px solid #b9cac5;border-radius:10px;font-size:16px}
+input:focus{outline:3px solid #daefe9;outline-offset:0;border-color:var(--teal)}
+#show{color:var(--teal);border:0;background:transparent;position:absolute;top:5px;right:4px;padding:0 11px;height:40px;font-size:14px}
+#enter{display:block;margin-top:18px;background:#096658;border:0;color:white;border-radius:10px;width:100%;height:50px;font-weight:600;font-size:16px}
+#enter:enabled:hover{background:#074e43}
+button:disabled{opacity:.7;cursor:wait}
+#message:not(:empty){color:#b53728;font-size:14px;margin-top:12px}
+.gate footer{justify-content:center;margin-top:20px}
+@media(max-width:940px){
+.grid{gap:12px}.card{padding:20px}.hero{padding:36px 0 30px}
+}
+@media(max-width:790px){
+.grid{grid-template-columns:1fr;gap:16px}.card{padding:23px}.card p{margin-bottom:18px}.cardbottom{padding-top:15px}
+h2{margin-top:16px;font-size:20px}.hero .scene{display:none}
+header .wrap{height:66px}.hero p{font-size:15px}.brand{font-size:16px}.brand svg{width:32px;height:32px}
+.panel{padding:26px 22px}.gate{margin-top:40px}.privacy,.back{font-size:13px}
+}
+</style></head><body><header><div class="wrap"><a class="brand" href="./index.html"><svg aria-hidden="true" viewBox="0 0 36 36" fill="none"><rect width="36" height="36" rx="10" fill="#096658"/><path d="M7 12.5 18 7l11 5.5v11L18 29 7 23.5z" fill="#ddf4e7"/><path d="m7 12.5 11 5.6 11-5.6M18 18.1V29m5.5-13.7-11-5.6" stroke="#096658" stroke-width="1.6"/></svg>仓配工具箱</a><span class="privacy"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M12 2 3 6v5q0 7 9 11 9-4 9-11V6zM8 12l3 3 5-6"/></svg>本机解密</span></div></header><main class="wrap"><section class="hero"><div><h1>仓配工作台</h1><p>选择要使用的工具，输入访问口令即可打开。</p></div><svg class="scene" aria-hidden="true" viewBox="0 0 332 139" fill="none" xmlns="http://www.w3.org/2000/svg">
+ <path d="m10 101 78-37 52 25-78 37zM173 96l84-41 72 34-86 41z" fill="#dfece6"/>
+ <path d="M54 86q-48-21 7-44l54-22q21-8 44 1l27 12q20 9 0 19l-38 17q-21 10 0 21l27 13q22 10 46-1l32-14" stroke="#68a293" stroke-width="2.4" stroke-dasharray="5 7" stroke-linecap="round"/>
+ <g stroke-linejoin="round">
+  <path d="m37 68 41-19 40 19-40 20z" fill="#f8d39b"/><path d="m37 68 41 20v36l-41-20z" fill="#e4a45b"/>
+  <path d="M78 88l40-20v36l-40 20z" fill="#bf743b"/>
+  <path d="m51 62 12-6 41 19-12 6z" fill="#fff1cf"/><path d="m92 81 12-6v14l-12 6z" fill="#ead3a8"/>
+  <path d="m44 85 18 9v10l-18-9z" fill="white"/>
+  <path d="m47 89 12 6m-12-3 7 3.5" stroke="#ad835a" stroke-width="1.4"/>
+  <path d="M196 57 257 27l51 25-62 30z" fill="#5caa97"/><path d="M196 57l50 25v39l-50-24z" fill="#2d8576"/>
+  <path d="m246 82 62-30v39l-62 30z" fill="#11594f"/>
+  <path d="m215 48 16-8 50 25-16 8z" fill="#b6e8cd"/><path d="m265 73 16-8v16l-16 8z" fill="#80c7b5"/>
+  <path d="m205 72 24 12v16l-24-12z" fill="#edfcf4"/>
+  <path d="m209 78 16 8m-16-4 9 4.5" stroke="#398572" stroke-width="2"/>
+  <path d="M154 39c0 11-15 25-15 25s-15-14-15-25a15 15 0 1 1 30 0" fill="#126a5d"/>
+  <circle cx="139" cy="39" r="5" fill="white"/>
+  <circle cx="296" cy="28" r="20" fill="#eaf6ef" stroke="#f5f8f6" stroke-width="4"/>
+  <path d="m288 28 6 6 11-12" stroke="#126a5d" stroke-linecap="round" stroke-width="3.5"/>
+ </g>
+</svg>
+</section><nav class="grid" aria-label="工具目录"><a class="card" href="./shipping/index.html"><div class="top"><span class="icon shipping"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M2 17V5h12v12H9m5-9h4l4 5v4h-2m-6 0h2m-14 0h3m12-8v4h5"/><circle cx="7" cy="17.5" r="2.4"/><circle cx="18" cy="17.5" r="2.4"/></svg></span><span class="ver">V9.1.8</span></div><h2>智能发货工作台</h2><p>导入订单与库存，预览配仓结果，生成完整的发货表。</p><div class="cardbottom"><span class="open"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><rect x="4" y="10" width="16" height="12" rx="3"/><path d="M7 10V7a5 5 0 0 1 10 0v3m-5 5v2"/></svg>解锁使用</span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></div></a><a class="card" href="./audit/index.html"><div class="top"><span class="icon audit"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><rect x="8" y="2" width="8" height="5" rx="2"/><path d="M8 4.5H6a2 2 0 0 0-2 2V20a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V6.5a2 2 0 0 0-2-2h-2M8 14l3 3 5-6"/></svg></span><span class="ver">V2.1.2</span></div><h2>智能配仓独立自检</h2><p>复核配仓规则，比对领星实际出库仓，导出差异明细。</p><div class="cardbottom"><span class="open"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><rect x="4" y="10" width="16" height="12" rx="3"/><path d="M7 10V7a5 5 0 0 1 10 0v3m-5 5v2"/></svg>解锁使用</span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></div></a><a class="card" href="./labels/index.html"><div class="top"><span class="icon labels"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M6 8V3h12v5M6 18H4a2 2 0 0 1-2-2v-6a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2h-2M17.5 11.5h1"/><path d="M6 14h12v7H6zm3 3.5h6"/></svg></span><span class="ver">V1.5</span></div><h2>VITE &amp; EKY 智能打单工作台</h2><p>生成 VITE 和 EKY 打单表，回填跟踪号与运费，导出出库单。</p><div class="cardbottom"><span class="open"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><rect x="4" y="10" width="16" height="12" rx="3"/><path d="M7 10V7a5 5 0 0 1 10 0v3m-5 5v2"/></svg>解锁使用</span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></div></a></nav><footer><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9v.5"/></svg>所有工具共用一组口令。重新打开或刷新页面时，需再次输入。</footer></main></body></html>
